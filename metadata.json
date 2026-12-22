@@ -1,0 +1,6 @@
+{
+  "name": "RxShelf Pharmacy Stock Manager",
+  "description": "Manage pharmacy medicine inventory, expiry alerts, and dispensing logs alongside a complete downloadable Python mini-project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

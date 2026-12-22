@@ -1,0 +1,6 @@
+# RxShelf Python Backend — Dependencies
+# This project intentionally uses ONLY the Python 3.10+ standard library
+# (sqlite3, csv, dataclasses, datetime, argparse, pathlib, shutil, unittest).
+# No external pip packages are required to run or test this project.
+#
+# Minimum Python version: 3.10
